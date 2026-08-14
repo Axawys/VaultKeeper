@@ -1,0 +1,40 @@
+# --- Служебные файлы, не входящие в репозиторий ---
+forclaude.md
+CLAUDE_READ.md
+.obsidian/
+
+# --- Flutter / Dart ---
+.dart_tool/
+.packages
+.pub-cache/
+.pub/
+build/
+*.dart.js
+*.info.json
+*.js_
+*.js.deps
+*.js.map
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata.bak
+
+# Сгенерированный код (drift / freezed / json_serializable)
+*.g.dart
+*.freezed.dart
+*.drift.dart
+
+# --- Linux desktop build ---
+linux/flutter/ephemeral/
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# --- ОС / прочее ---
+*.swp
+*~
+.DS_Store
+coverage/
